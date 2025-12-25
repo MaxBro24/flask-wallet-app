@@ -1,0 +1,7 @@
+{
+  "app": "your-wallet-app",
+  "branch": "main",
+  "buildCommand": "pip install -r requirements.txt",
+  "startCommand": "gunicorn app:app",
+  "port": 3000
+}
